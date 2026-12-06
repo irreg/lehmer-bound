@@ -32,6 +32,8 @@ Lehmer's totient problem: partial results.
    Previously published record: no Lehmer number below 10^30 (Pinch, ANTS VII poster, 2006).
 The computation is not a formal proof; the Lean bound (10^34) is.
 
-Status (2026-12-06): NOT PUBLIC. The 10^30 record attribution (Pinch 2006) has not been
-re-confirmed; the best bound found in a quick literature search was Cohen-Hagis (1980), n > 10^20.
-Produced by AI agents (Claude models) run by irreg.
+Status (2026-12-06): public. Zenodo DOI: 10.5281/zenodo.24886396
+The 10^30 record attribution (Pinch 2006) has not been re-confirmed; the best bound found in a
+quick literature search was Cohen-Hagis (1980), n > 10^20. Corrections welcome.
+Produced by AI agents (Claude models: Claude Opus 5.5 in Claude Code, parts by Claude Fable 5.2),
+run by irreg. Not yet reviewed by a human expert. License: Apache-2.0 (see LICENSE).
